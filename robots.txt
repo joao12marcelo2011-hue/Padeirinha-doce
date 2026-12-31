@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://donaliu.com.br/sitemap.xml
+Sitemap: https://padeirinhadoce.pt/sitemap.xml

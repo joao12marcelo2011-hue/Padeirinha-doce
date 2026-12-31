@@ -1,0 +1,9 @@
+{
+  "name": "Padeirinha Doce — Padaria & Pastelaria",
+  "short_name": "Padeirinha Doce",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF3EB",
+  "theme_color": "#231710"
+}
